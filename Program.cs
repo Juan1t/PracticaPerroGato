@@ -1,4 +1,4 @@
 ﻿// See https://aka.ms/new-console-template for more information
 Console.WriteLine("Hello, World!");
 
-console.WriteLine("Este es un proyecto de practica para manejar perros.");
+console.writeLine("Hola, este es un cambio en el archivo Program.cs");
