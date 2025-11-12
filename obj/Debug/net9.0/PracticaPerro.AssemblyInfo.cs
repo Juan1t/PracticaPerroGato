@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PracticaPerro")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a248cf4cea89df8c3c3125e5404385483058c29d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fb0602632321bc3a81187764871a1a74d500133d")]
 [assembly: System.Reflection.AssemblyProductAttribute("PracticaPerro")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PracticaPerro")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
